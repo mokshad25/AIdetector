@@ -1,7 +1,7 @@
 // app.js — All frontend logic
 // Communicates with the FastAPI backend, renders results.
 
-const API_BASE = "http://localhost:8000/api";
+const API_BASE = "https://mokshadk4175-aidetector.hf.space/api";
 const DETECTION_THRESHOLD = 0.63;
 
 // ── Sample text for demo ──
