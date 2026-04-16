@@ -104,8 +104,14 @@ btnAnalyze.addEventListener("click", async () => {
     });
 
     if (!res.ok) {
-      const err = await res.json();
-      throw new Error(err.detail || "Analysis failed.");
+      let detail = `Server error ${res.status}`;
+      try {
+        const err = await res.json();
+        detail = err.detail || detail;
+      } catch (_) {
+        // Server returned non-JSON (e.g. HTML 500 from a proxy)
+      }
+      throw new Error(detail);
     }
 
     const data = await res.json();

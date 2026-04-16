@@ -1,4 +1,4 @@
-# api/routes.py
+
 # API endpoints — thin layer that validates input, calls core logic,
 # returns structured responses. No business logic lives here.
 
@@ -28,7 +28,7 @@ async def health_check():
     """
     return HealthResponse(
         status="ok",
-        model_loaded=bert_scorer._pipeline is not None,
+        model_loaded=bert_scorer._model is not None,
         model_id=settings.MODEL_ID,
         environment=settings.ENVIRONMENT,
     )

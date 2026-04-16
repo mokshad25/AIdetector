@@ -1,4 +1,4 @@
-# api/schemas.py
+
 # Pydantic models define the exact shape of every request and response.
 # This gives us automatic validation + auto-generated API docs for free.
 

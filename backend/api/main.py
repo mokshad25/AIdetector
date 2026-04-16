@@ -1,4 +1,4 @@
-# api/main.py
+
 # Application entry point.
 # Handles startup (model loading), CORS, and router registration.
 

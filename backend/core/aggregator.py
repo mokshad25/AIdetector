@@ -1,4 +1,4 @@
-# core/aggregator.py
+
 # Combines BERT score + stylometric score into a final probability.
 
 from core.stylometrics import compute_stylometric_score

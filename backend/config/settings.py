@@ -12,13 +12,5 @@ class Settings:
     MAX_SENTENCES: int = 40
     TEMPERATURE: float = 2.5   # ← make sure this is 2.5
     ENVIRONMENT: str = os.getenv("ENVIRONMENT", "development")
-    ALLOWED_ORIGINS: list = [
-        "http://localhost:3000",
-        "http://localhost:5500",
-        "http://127.0.0.1:5500",
-        "http://localhost:5501",
-        "http://127.0.0.1:5501",
-        "https://*.vercel.app",
-    ]
-
+    ALLOWED_ORIGINS: list = ["*"]
 settings = Settings()
